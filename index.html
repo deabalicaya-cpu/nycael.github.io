@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background: linear-gradient(180deg, #2b193d 0%, #fff5f8 60%);
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+
+    .container {
+      max-width: 650px;
+      background: white;
+      padding: 40px;
+      border-radius: 18px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+      line-height: 1.7;
+      text-align: left;
+      animation: fadeIn 2s ease-in;
+      position: relative;
+      z-index: 2;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-weight: normal;
+      margin-bottom: 20px;
+      color: #6b4a8c;
+    }
+
+    .signature {
+      margin-top: 30px;
+      text-align: right;
+      font-style: italic;
+      color: #6b4a8c;
+    }
+
+    /* Spotify top section */
+    .spotify {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .spotify p {
+      font-style: italic;
+      color: #6b4a8c;
+      margin-bottom: 10px;
+    }
+
+    a.spotify-link {
+      text-decoration: none;
+      color: white;
+      background-color: #1db954;
+      padding: 10px 22px;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: all 0.2s ease;
+      display: inline-block;
+    }
+
+    a.spotify-link:hover {
+      opacity: 0.85;
+      transform: scale(1.05);
+    }
+
+    /* intro lines */
+    .intro {
+      font-style: italic;
+      color: #6b4a8c;
+      margin-bottom: 25px;
+      opacity: 0;
+      animation: appear 1.5s forwards;
+    }
+
+    .intro.second {
+      animation-delay: 1.5s;
+    }
+
+    .intro.third {
+      animation-delay: 3s;
+    }
+
+    @keyframes appear {
+      to { opacity: 1; }
+    }
+
+    @media (max-width: 700px) {
+      .container {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- 🎵 Spotify now at the top -->
+    <div class="spotify">
+      <p>This song always reminds me of you.</p>
+      <a class="spotify-link" href="https://open.spotify.com/track/1HMQmOWrkieKYWlFsjUP3D" target="_blank">
+        🎵 Play on Spotify
+      </a>
+    </div>
+
+    <!-- intro lines -->
+    <p class="intro">Before you read this… take a breath.</p>
+    <p class="intro second">This page was made with you in mind.</p>
+    <p class="intro third">And I hope it makes you feel a little less alone.</p>
+
+    <h1>Hi Zin.</h1>
+
+    <p>I don’t really know how to start this, but I just wanted to say this somewhere you can come back to.</p>
+
+    <p>I appreciate you. Not because of what you do, not because of what you give—just you, existing.</p>
+
+    <p>I know there are days na parang ang bigat, na parang kailangan mong maging strong kahit pagod ka na.</p>
+
+    <p>Gusto ko lang ipaalala na hindi mo kailangan laging maging matatag.</p>
+
+    <p>And kung dumating man yung oras na ganon—I hope you remember this: may taong naniniwala pa rin sayo.</p>
+
+    <p>Take things one day at a time. Be gentle with yourself. You deserve that.</p>
+
+    <div class="signature">– cael</div>
+
+  </div>
+
+</body>
+</html>
